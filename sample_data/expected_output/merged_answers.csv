@@ -1,0 +1,16 @@
+Deal ID,Preferred Series and Applicable “Original Issue Price”,Round of Financing,Round of Financing: Main,Prior Round of Financing,Up/Down Round,Authorized Class and Series of Shares,Number of Series of Common Stock,Number of Series of Preferred Stock,Total Shares Authorized Per Series,Issuer,Issuer State of Incorporation,"""Qualified IPO"" Definition Exists?","""Qualified IPO"" Min Proceeds","""Qualified IPO"" Min Proceeds Calculated On","""Qualified IPO"" Min Share Price","""Qualified IPO"" Min Multiple Over Investment",Liquidation Preference Exists?,Liquidation Preferences Seniority,Liquidation Preference Price,Liquidation Preference Multiple,Participating Preferred,Participation Cap,Redeemable,Redemption Type,Anti-Dilution Type,Pay to Play Exists?,Dividends Provision Exists?,Dividends Cumulative,Preferred Series and Applicable Dividend Rate,Dividend Rate,Type of Securities Issued,Type of Warrants Issued,"Counsel of Lead Investor, Entity","Counsel to Lead Investor, Individual","Counsel to Issuer, Entity","Counsel to Issuer, Individual",Issuer Address,Closings,Investor Schedule Exists,Closing Dates,Number of Closings,Total Common Shares,Total Preferred Shares,Total Debt,Total New Money,Total Purchase Price,Additional Subsequent Closings?,Proceeded by Convertible Note?,Investor Fee Cap,Investor; Investor Representative,Drag Along Rights Exist?,Pre-Money Valuation,Post-Money Valuation,File Name
+90001,Series A: $1.25,Series A,Series A,Seed,Silent,Common; Series A Preferred,1,1,"Common: 25,000,000; Series A Preferred: 8,000,000","Example Robotics, Inc.",State of Example,yes,50000000,Gross,3.75,3x,yes,Series A senior to Common | Senior to Common Stock,1.25,Series A: 1x,No,,No,,Broad-Based Weighted Average,no,yes,No,Series A: 6%,6%,Preferred,,Counsel C,Attorney C,Counsel D,Attorney D,"100 Example Way, Sample City, EX 00000","{
+  ""date"": ""3/14/2025"",
+  ""preferredShares"": 4400000,
+  ""commonShares"": null,
+  ""purchasePrice"": 5500000,
+  ""newMoney"": 5000000,
+  ""debt"": 500000
+}; {
+  ""date"": ""4/14/2025"",
+  ""preferredShares"": 1600000,
+  ""commonShares"": null,
+  ""purchasePrice"": 2000000,
+  ""newMoney"": 2000000,
+  ""debt"": null
+}",Yes,3/14/2025; 4/14/2025,2,,6000000,500000,7000000,7500000,Yes,Yes,50000,Investor Alpha; Investor Alpha,yes,20000000,27500000,90001 Example Robotics Series A - COI.pdf | 90001 Example Robotics Series A - Stock Purchase Agreement.pdf | 90001 Example Robotics Series A - Term Sheet.pdf | 90001 Example Robotics Series A - Voting Agreement.pdf

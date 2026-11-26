@@ -1,0 +1,143 @@
+PDF File Name: 90001 Example Robotics Series A - COI.pdf
+
+File Name: 90001 Example Robotics Series A - COI.pdf
+Page Number: 1
+AMENDED AND RESTATED CERTIFICATE OF INCORPORATION
+OF
+EXAMPLE ROBOTICS, INC.
+
+(Synthetic sample document generated for software testing. All names and figures are fictional.)
+
+Example Robotics, Inc., a corporation organized and existing under the General Corporation Law of the State of Example (the "General Corporation Law"), hereby certifies as follows:
+
+1. The name of this corporation is Example Robotics, Inc. (the "Corporation"). The Corporation was originally incorporated on June 1, 2022.
+
+2. This Amended and Restated Certificate of Incorporation was duly adopted by the Board of Directors and the stockholders of the Corporation in accordance with the General Corporation Law.
+
+FIRST: The name of the Corporation is Example Robotics, Inc.
+
+SECOND: The address of the registered office of the Corporation is 100 Example Way, Sample City, EX 00000. The name of its registered agent at that address is Sample Agent Services.
+
+THIRD: The purpose of the Corporation is to engage in any lawful act or activity for which corporations may be organized under the General Corporation Law.
+
+FOURTH: The total number of shares of all classes of stock which the Corporation is authorized to issue is 33,000,000 shares, consisting of (a) 25,000,000 shares of Common Stock, $0.0001 par value per share ("Common Stock"), and (b) 8,000,000 shares of Preferred Stock, $0.0001 par value per share ("Preferred Stock"), all of which are designated "Series A Preferred Stock".
+
+File Name: 90001 Example Robotics Series A - COI.pdf
+Page Number: 2
+A. COMMON STOCK. Each share of Common Stock is entitled to one vote on each matter submitted to the stockholders.
+
+B. PREFERRED STOCK.
+
+1. Dividends. The holders of Series A Preferred Stock shall be entitled to receive, when, as and if declared by the Board of Directors, non-cumulative dividends at the rate of 6% of the Original Issue Price per annum, in preference to any dividend on Common Stock. The "Original Issue Price" of the Series A Preferred Stock is $1.25 per share.
+
+2. Liquidation Preference. In the event of any liquidation, dissolution or winding up of the Corporation or any Deemed Liquidation Event, the holders of Series A Preferred Stock shall be paid, before any payment to the holders of Common Stock, an amount per share equal to the greater of (a) one (1) times the Original Issue Price plus any declared but unpaid dividends, or (b) the amount payable had all shares of Series A Preferred Stock been converted into Common Stock. The remaining assets shall then be distributed to the holders of Common Stock. The Series A Preferred Stock does not otherwise participate.
+
+3. Conversion. Each share of Series A Preferred Stock is convertible at any time, at the option of the holder, into one share of Common Stock, subject to adjustment. Each share shall convert automatically upon the closing of a Qualified IPO. A "Qualified IPO" means a firm commitment underwritten public offering at a price of at least $3.75 per share (three times the Original Issue Price) with gross proceeds to the Corporation of at least $50,000,000.
+
+4. Anti-Dilution. The conversion price of the Series A Preferred Stock is subject to broad-based weighted average adjustment for issuances below the then-current conversion price, subject to customary exceptions.
+
+5. Redemption. The Series A Preferred Stock is not redeemable at the option of the holder.
+
+Executed by an authorized officer on March 14, 2025.
+
+EXAMPLE ROBOTICS, INC.
+By: Officer A, Chief Executive Officer
+
+
+PDF File Name: 90001 Example Robotics Series A - Stock Purchase Agreement.pdf
+
+File Name: 90001 Example Robotics Series A - Stock Purchase Agreement.pdf
+Page Number: 1
+SERIES A PREFERRED STOCK PURCHASE AGREEMENT
+
+(Synthetic sample document generated for software testing. All names and figures are fictional.)
+
+This Series A Preferred Stock Purchase Agreement (this "Agreement") is made as of March 14, 2025 by and among Example Robotics, Inc. (the "Company") and the investors listed on Exhibit A (each a "Purchaser").
+
+1. Purchase and Sale of Stock.
+
+1.1 Sale and Issuance. Each Purchaser agrees to purchase, and the Company agrees to sell and issue to each Purchaser, the number of shares of Series A Preferred Stock set forth opposite that Purchaser's name on Exhibit A, at a purchase price of $1.25 per share.
+
+1.2 Initial Closing. The initial purchase and sale shall take place remotely on March 14, 2025 (the "Initial Closing"). At the Initial Closing the Company shall issue 4,400,000 shares of Series A Preferred Stock for an aggregate purchase price of $5,500,000, consisting of $5,000,000 in cash and the cancellation of $500,000 of principal and accrued interest under outstanding convertible promissory notes.
+
+1.3 Additional Closing. The Company may sell up to 1,600,000 additional shares at one or more additional closings within 60 days after the Initial Closing. An additional closing of 1,600,000 shares for $2,000,000 in cash will take place on April 14, 2025 (the "Additional Closing").
+
+1.4 Use of Proceeds. The Company will use the proceeds for product development and working capital.
+
+File Name: 90001 Example Robotics Series A - Stock Purchase Agreement.pdf
+Page Number: 2
+EXHIBIT A - SCHEDULE OF PURCHASERS
+
+Initial Closing - March 14, 2025
+Investor Alpha: 3,600,000 shares; $4,500,000 (including $500,000 of converted notes)
+Investor Beta: 800,000 shares; $1,000,000
+
+Additional Closing - April 14, 2025
+Investor Beta: 1,600,000 shares; $2,000,000
+
+Total: 6,000,000 shares of Series A Preferred Stock; aggregate purchase price $7,500,000.
+
+2. Counsel. Counsel C (Attorney C) represents the lead investor, Investor Alpha. Counsel D (Attorney D) represents the Company.
+
+3. Notices. Notices to the Company shall be sent to 100 Example Way, Sample City, EX 00000.
+
+The parties have executed this Agreement as of the date first written above.
+
+EXAMPLE ROBOTICS, INC.
+By: Officer A, Chief Executive Officer
+
+INVESTOR ALPHA
+By: Partner A
+
+INVESTOR BETA
+By: Partner B
+
+
+PDF File Name: 90001 Example Robotics Series A - Term Sheet.pdf
+
+File Name: 90001 Example Robotics Series A - Term Sheet.pdf
+Page Number: 1
+SUMMARY OF TERMS FOR SERIES A PREFERRED STOCK FINANCING OF
+EXAMPLE ROBOTICS, INC.
+
+January 2025
+
+(Synthetic sample document generated for software testing. All names and figures are fictional.)
+
+This term sheet summarizes the principal terms of the Series A Preferred Stock financing of Example Robotics, Inc. (the "Company"). Except for the provisions on expenses, this term sheet is not legally binding.
+
+Issuer: Example Robotics, Inc.
+
+Security: Series A Preferred Stock (the "Series A Preferred").
+
+Amount Raised: Up to $7,500,000, consisting of $7,000,000 in new money and the conversion of $500,000 of outstanding convertible promissory notes issued in the Company's Seed round.
+
+Price Per Share: $1.25 per share (the "Original Issue Price"), based on a pre-money valuation of $20,000,000 on a fully diluted basis.
+
+Post-Money Valuation: $27,500,000.
+
+Investors: Investor Alpha (lead investor) and Investor Beta.
+
+Closings: An initial closing, and one or more additional closings within 60 days after the initial closing.
+
+File Name: 90001 Example Robotics Series A - Term Sheet.pdf
+Page Number: 2
+Dividends: Non-cumulative dividends at 6% of the Original Issue Price per annum, when, as and if declared by the Board.
+
+Liquidation Preference: 1x the Original Issue Price plus declared but unpaid dividends, senior to the Common Stock. Non-participating.
+
+Conversion: Convertible 1:1 into Common Stock at any time at the option of the holder. Automatic conversion upon a Qualified IPO (gross proceeds of at least $50,000,000 at a price of at least $3.75 per share).
+
+Anti-dilution: Broad-based weighted average.
+
+Redemption: None.
+
+Pay-to-Play: None.
+
+Drag-Along: Holders of Series A Preferred and Common Stock will enter into a voting agreement with customary drag-along provisions.
+
+Board of Directors: Three directors: one elected by the Series A Preferred, one elected by the Common Stock and one independent director agreed by both.
+
+Expenses: The Company will reimburse the reasonable legal fees of counsel to the lead investor, up to $50,000.
+
+Counsel: Counsel C (for the investors); Counsel D (for the Company).

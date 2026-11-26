@@ -1,0 +1,8 @@
+[flake8]
+# Keep in step with [tool.ruff] line-length in pyproject.toml (flake8 can't read pyproject).
+max-line-length = 100
+exclude = .git,__pycache__,.venv,venv,build,dist
+# The sample generator holds document text with one paragraph per line; wrapping
+# those lines would change the PDFs and the reference OCR text.
+per-file-ignores =
+    tools/make_sample_deal.py: E501

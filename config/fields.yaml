@@ -1,0 +1,51 @@
+# Field sets for `deal-docs extract-answer-fields --field-set <name>`.
+# Each name maps to a list of answer-key column headers (they must match the
+# spreadsheet exactly). Add or edit sets here instead of changing code.
+
+default: closing_and_economics
+
+field_sets:
+  closing_and_economics:
+    - Closing Dates
+    - Liquidation Preferences Seniority
+    - Total Purchase Price
+    - Participation Cap
+    - Total New Money
+    - Total Debt
+    - Anti-Dilution Type
+    - Dividends Cumulative
+
+  valuation_and_round:
+    - Preferred Series and Applicable “Original Issue Price”
+    - Type of Securities Issued
+    - Pre-Money Valuation
+    - "Round of Financing"
+    - "Round of Financing: Main"
+    - Post-Money Valuation
+    - Prior Round of Financing
+    - Up/Down Round
+    - Authorized Class and Series of Shares
+    - Number of Series of Common Stock
+    - Number of Series of Preferred Stock
+    - Issuer
+    - Counsel of Lead Investor, Entity
+    - Issuer State of Incorporation
+    - Counsel to Issuer, Entity
+
+  liquidation_preference:
+    - Liquidation Preference Exists?
+    - Liquidation Preferences Seniority
+    - Liquidation Preference Price
+    - Liquidation Preference Multiple
+
+  qualified_ipo:
+    - '"Qualified IPO" Definition Exists?'
+    - '"Qualified IPO" Min Proceeds'
+    - '"Qualified IPO" Min Proceeds Calculated On'
+    - '"Qualified IPO" Min Share Price'
+    - '"Qualified IPO" Min Multiple Over Investment'
+
+  counsel_and_address:
+    - Counsel to Lead Investor, Individual
+    - Counsel to Issuer, Individual
+    - Issuer Address
